@@ -1,4 +1,4 @@
-/* ================= GLOBAL VARIABLES & BASE ================= */
+/* GLOBAL VARIABLES & BASE */
 :root {
     --lilac-bg: #814b8e;
     --lilac-dark: #511c66;
@@ -25,7 +25,7 @@ main {
     flex: 1;
 }
 
-/* ================= SHARED HEADER / NAVBAR ================= */
+/* NAVBAR */
 .nav-logo {
     width: 48px;
     height: 48px;
@@ -64,7 +64,7 @@ main {
     box-shadow: 0 0 0 0.2rem rgba(129, 75, 142, 0.25);
 }
 
-/* ================= SHARED FOOTER ================= */
+/* FOOTER */
 .site-footer {
     background-color: var(--lilac-dark);
 }
@@ -117,7 +117,7 @@ main {
     text-decoration: underline;
 }
 
-/* ================= HOME SECTION 1: HERO ================= */
+/* HOME SECTION 1: HERO */
 .hero-image-wrapper {
     width: 100%;
     height: 520px;
@@ -132,7 +132,7 @@ main {
     display: block;
 }
 
-/* ================= HOME SECTION 2: INTRO BANNER ================= */
+/* HOME SECTION 2: INTRO BANNER */
 .intro-section {
     background-color: var(--lilac-bg);
 }
@@ -171,7 +171,7 @@ main {
     line-height: 1.5;
 }
 
-/* ================= HOME SECTION 3: FEATURED DISH ================= */
+/* HOME SECTION 3: FEATURED DISH */
 .dish-image-wrapper {
     width: 100%;
     height: 520px;
@@ -206,7 +206,7 @@ main {
 }
 
 
-/* ================= ABOUT PAGE ================= */
+/* ABOUT PAGE */
 .about-section {
     background-color: var(--cream-bg);
 }
@@ -238,7 +238,7 @@ main {
     display: block;
 }
 
-/* ================= GALLERY PAGE ================= */
+/* GALLERY PAGE */
 .gallery-banner {
     width: 100%;
     height: 140px;
@@ -319,7 +319,7 @@ main {
     font-weight: 700;
 }
 
-/* ================= CONTACT PAGE ================= */
+/* CONTACT PAGE */
 .contact-banner {
     width: 100%;
     height: 140px;
@@ -434,7 +434,7 @@ main {
     display: block;
 }
 
-/* ================= SHARED BUTTONS & UTILITIES ================= */
+/* SHARED BUTTONS & UTILITIES */
 .btn-lilac {
     background-color: var(--lilac-bg);
     color: var(--white);
@@ -489,7 +489,7 @@ main {
     color: var(--white);
 }
 
-/* ================= ORDER / MENU PAGE ================= */
+/* ORDER / MENU PAGE */
 .order-page-section {
     background-color: var(--cream-bg);
 }
@@ -800,7 +800,7 @@ main {
     text-decoration: none;
 }
 
-/* ================= CHECKOUT PAGE (ORDER.HTML) ================= */
+/* CHECKOUT PAGE */
 .checkout-section {
     background-color: var(--cream-bg);
 }
@@ -867,7 +867,6 @@ main {
     line-height: 1.1;
 }
 
-/* Pickup Time Modal (Wireframe Page 7) */
 .time-slot-option {
     width: 100%;
     display: flex;
@@ -909,7 +908,7 @@ main {
     background-color: #4f4f4f;
 }
 
-/* ================= CONFIRMATION PAGE (WIREFRAME PAGE 8) ================= */
+/* CONFIRMATION PAGE */
 .confirm-banner {
     background-color: var(--lilac-bg);
     border-bottom: 2px solid var(--text-dark);

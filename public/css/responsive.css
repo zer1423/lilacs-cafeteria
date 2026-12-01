@@ -1,4 +1,4 @@
-/* ================= TABLET & MOBILE OVERRIDES ================= */
+/* TABLET & MOBILE OVERRIDES */
 @media (max-width: 991.98px) {
     .hero-image-wrapper,
     .dish-image-wrapper {
@@ -146,9 +146,6 @@
         padding: 20px;
     }
 
-/* =========================================
-   ORDER 1 - MENU PAGE (order.html)
-========================================= */
 
 @media (max-width: 767.98px) {
 
@@ -258,11 +255,6 @@
     }
 }
 
-
-/* =========================================
-   ORDER 2 - CHECKOUT PAGE (order2.htm)
-========================================= */
-
 @media (max-width: 767.98px) {
 
     .checkout-section {
@@ -344,10 +336,6 @@
 }
 
 
-/* =========================================
-   ORDER 3 - CONFIRMATION PAGE (order3.html)
-========================================= */
-
 @media (max-width: 767.98px) {
 
     .confirmation-section {
@@ -389,7 +377,6 @@
         line-height: 1.5;
     }
 
-    /* Additional details and order summary */
     .confirmation-order-details {
         width: 100%;
         padding: 12px;

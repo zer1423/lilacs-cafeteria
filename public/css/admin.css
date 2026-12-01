@@ -15,7 +15,7 @@ body.admin-body {
     min-height: 100vh;
 }
 
-/* ================= ADMIN LOGIN (WIREFRAME PAGE 9) ================= */
+/* ADMIN LOGIN */
 .admin-login-bg {
     min-height: 100vh;
     background: linear-gradient(rgba(20, 12, 24, 0.45), rgba(20, 12, 24, 0.55)),
@@ -81,7 +81,7 @@ body.admin-body {
     box-shadow: 0 0 0 0.2rem rgba(81, 28, 102, 0.2);
 }
 
-/* ================= ADMIN SHELL & SIDEBAR (WIREFRAME PAGES 10-13) ================= */
+/*  ADMIN SHELL & SIDEBAR */
 .admin-shell {
     display: flex;
     min-height: 100vh;
@@ -225,7 +225,7 @@ body.admin-body {
     border-color: var(--lilac-dark);
 }
 
-/* ================= ADMIN ORDER CARDS (WIREFRAME PAGE 10) ================= */
+/* ADMIN ORDER CARDS */
 .admin-order-card {
     background-color: var(--white);
     border: 1.5px solid #6c5f74;
@@ -275,7 +275,7 @@ body.admin-body {
 .status-picked_up { background-color: #e2e3e5; color: #41464b; }
 .status-cancelled { background-color: #f8d7da; color: #842029; }
 
-/* ================= ADMIN MENU ROWS (WIREFRAME PAGE 11) ================= */
+/* ADMIN MENU ROWS */
 .admin-menu-row {
     background-color: #ebe9ec;
     border: 1.5px solid var(--text-dark);
@@ -325,7 +325,7 @@ body.admin-body {
     background-color: rgba(200, 30, 30, 0.1);
 }
 
-/* ================= ADMIN ACCOUNTS TABLE (WIREFRAME PAGE 13) ================= */
+/* ADMIN ACCOUNTS TABLE */
 .admin-table-card {
     background-color: var(--white);
     border: 1.5px solid var(--text-dark);
@@ -333,7 +333,7 @@ body.admin-body {
     overflow: hidden;
 }
 
-/* ================= DELETE CONFIRMATION MODAL (WIREFRAME PAGES 15 & 17) ================= */
+/* DELETE CONFIRMATION MODAL  */
 .delete-alert-icon {
     width: 96px;
     height: 96px;
